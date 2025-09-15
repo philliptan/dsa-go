@@ -1,0 +1,1 @@
+- Go modules & project layout • Testing & benchmarking (go test -bench=.) • Slices vs arrays & gotchas • Generics patterns for DSA
